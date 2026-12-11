@@ -1,0 +1,15 @@
+{
+  "page": 1,
+  "perPage": 1,
+  "totalCount": 1,
+  "currentCount": 1,
+  "matchCount": 1,
+  "data": [
+    {
+      "주차장관리번호": "DEMO-0001",
+      "주차장명": "Nearby Public Parking Lot",
+      "총주차구획수": 1000,
+      "총잔여주차구획수": 380
+    }
+  ]
+}
